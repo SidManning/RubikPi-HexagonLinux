@@ -307,7 +307,8 @@ config USE_OF
 	select OF_EARLY_FLATTREE
 
 config DTB_BUILTIN
-	def_bool y
+	default y
+	bool "Device tree is builtin"
 	help
 	  Temporary bringup option; assumes DTB is built into kernel somewhere.
 
