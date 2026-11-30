@@ -126,7 +126,7 @@ saveconfig:
              savedefconfig
 
 push:
-	scp ${OBJ_DIR}/vmlinux.bin rpi:/home/ubuntu/hexagon/startup
+	scp ${OBJ_DIR}/vmlinux.bin aus-rpi:/home/ubuntu/hexagon/startup
 	scp sm7325dsp.dtb rpi:/home/ubuntu/hexagon/startup
 pushk:
 	scp ${OBJ_DIR}/vmlinux.bin rpi:/home/ubuntu/hexagon/startup
